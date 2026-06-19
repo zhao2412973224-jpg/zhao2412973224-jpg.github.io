@@ -1,0 +1,28 @@
+baseURL = "https://zhao2412973224-jpg.github.io/"
+languageCode = "zh-cn"
+title = "赵江宇 - 开发者作品集"
+theme = "portfolio"
+defaultContentLanguage = "zh-cn"
+
+[params]
+  author = "赵江宇"
+  description = "个人开发者作品集"
+  email = "2412973224@QQ.com"
+  
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    name = "项目"
+    url = "/projects/"
+    weight = 3
+  [[menu.main]]
+    name = "联系"
+    url = "/contact/"
+    weight = 4
